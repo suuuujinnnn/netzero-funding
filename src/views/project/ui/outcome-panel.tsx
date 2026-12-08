@@ -59,7 +59,7 @@ export function OutcomePanel() {
               <dd>2,274 kgCO₂eq</dd>
             </div>
           </dl>
-          <p>발전소명 · 햇빛바람안동 1호</p>
+          <p>발전소명 · 햇빛바람안동 2호</p>
           <details className="outcome-certificates">
             <summary>소각 인증서 번호 6개</summary>
             <div className="certificate-table">
