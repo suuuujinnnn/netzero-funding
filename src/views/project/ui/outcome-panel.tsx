@@ -94,7 +94,7 @@ export function OutcomePanel() {
         </section>
         <section>
           <h2>결과보고서 다운로드</h2>
-          <ReportButtons />
+          <ReportButtons showDescriptions />
         </section>
         <section>
           <h2>프로젝트 기획 및 운영</h2>
