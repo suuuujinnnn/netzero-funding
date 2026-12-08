@@ -5,7 +5,7 @@ export const projectTabs = [
   ["plan", "사용계획"],
   ["partners", "관련단체"],
   ["history", "명예의 전당"],
-  ["donate", "기부하기"],
+  ["donate", "결과보고"],
 ] as const;
 
 export type ProjectTab = (typeof projectTabs)[number][0];

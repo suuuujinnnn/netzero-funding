@@ -3,6 +3,7 @@ import { ArrowDown, ArrowUpRight, Leaf, Sparkles, Sun } from "lucide-react";
 import { projectTabHref } from "../project-tabs";
 import { FUNDING_TARGET, type FundingState } from "./funding-data";
 import { FundingGoalNotice } from "./funding-goal-notice";
+import { ReportButtons } from "./report-buttons";
 import { FundingStatus } from "./funding-status";
 const number = new Intl.NumberFormat("ko-KR");
 
@@ -83,6 +84,10 @@ export function ProjectHero({
         <span className="garden-card-tag">
           <Leaf size={12} /> 재생에너지 인증서 REC
         </span>
+        <div className="mission-reports">
+          <strong>결과보고서 다운로드</strong>
+          <ReportButtons />
+        </div>
       </article>
       <article className="garden-card garden-join">
         <p className="garden-card-label">
@@ -127,7 +132,7 @@ export function ProjectHero({
         <p>모금기간 2026.11.23 — 2026.12.06</p>
         {goalReached && <FundingGoalNotice />}
         <a className="mk-button" href={projectTabHref("donate")}>
-          기부하기 <ArrowUpRight size={18} />
+          결과보고 보기 <ArrowUpRight size={18} />
         </a>
         <FundingStatus state={state} />
       </article>

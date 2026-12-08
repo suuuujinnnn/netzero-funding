@@ -139,7 +139,7 @@ export function ProjectHome() {
       <section className="explain-end mk-wrap">
         <p>학생의 선택으로 시작하는 캠퍼스 에너지 전환</p>
         <a className="mk-button" href={projectTabHref("donate")}>
-          참여 방법 확인하기 <ArrowUpRight size={18} />
+          결과보고 보기 <ArrowUpRight size={18} />
         </a>
       </section>
     </>

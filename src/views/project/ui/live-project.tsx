@@ -11,7 +11,7 @@ import { ProjectHero } from "./project-hero";
 import type { FundingState } from "./funding-data";
 import { HistoryPanel } from "./history-panel";
 import { FUNDING_TARGET, loadFunding } from "./funding-data";
-import { DonatePanel } from "./donate-panel";
+import { OutcomePanel } from "./outcome-panel";
 import type { ProjectTab } from "../project-tabs";
 
 export function LiveProject({
@@ -121,7 +121,7 @@ export function LiveProject({
       panels={{
         ...panels,
         history: <HistoryPanel state={state} />,
-        donate: <DonatePanel goalReached={goalReached} />,
+        donate: <OutcomePanel />,
       }}
     />
   );

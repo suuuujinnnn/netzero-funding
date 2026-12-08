@@ -135,7 +135,7 @@ for (const file of [
   "src/app/favicon.ico",
   "src/app/icon.svg",
   "src/views/project/ui/project-view.tsx",
-  "src/views/project/ui/donate-panel.tsx",
+  "src/views/project/ui/outcome-panel.tsx",
   "src/views/project/ui/effects/effects-content.tsx",
   "public/assets/illustrations/green-classroom.png",
   "public/assets/mrdrKookmin.png",
