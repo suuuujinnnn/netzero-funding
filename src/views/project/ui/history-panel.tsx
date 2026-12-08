@@ -107,7 +107,7 @@ export function HistoryPanel({ state }: { state: FundingState }) {
             </>
           ) : hasFunding ? (
             <p className="supporter-empty">
-              아직 공개된 참여자 이름이 없습니다.
+              모금이 종료되었습니다. 참여해 주신 모든 분께 감사드립니다.
             </p>
           ) : null}
           {state.status === "unconfigured" ? (
@@ -120,8 +120,7 @@ export function HistoryPanel({ state }: { state: FundingState }) {
         </div>
       </div>
       <p className="history-privacy">
-        공개에 동의하고 입금 확인이 완료된 참여자의 이름만 표시합니다. 시트 변경
-        사항은 자동으로 반영되며, 시간이 걸릴 수 있습니다.
+        모금 종료 시점의 최종 달성률을 표시합니다.
       </p>
     </>
   );
