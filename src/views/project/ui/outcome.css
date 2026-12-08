@@ -14,6 +14,54 @@
   font-size: 1.45rem;
   margin: 0 0 1.25rem;
 }
+.outcome-certificates {
+  margin-top: 1rem;
+  padding: 0.8rem 1rem;
+  border: 1px solid #dbe3d7;
+  border-radius: 12px;
+}
+.outcome-certificates summary {
+  display: list-item;
+  cursor: pointer;
+  font-weight: 700;
+}
+.certificate-table {
+  margin-top: 0.85rem;
+  overflow-x: auto;
+}
+.certificate-table table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+  font-variant-numeric: tabular-nums;
+}
+.certificate-table th,
+.certificate-table td {
+  padding: 0.65rem 0.75rem;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid #dbe3d7;
+}
+.certificate-table th {
+  background: #eef3e8;
+}
+.certificate-table td {
+  white-space: nowrap;
+}
+@media (max-width: 760px) {
+  .certificate-table th,
+  .certificate-table td {
+    padding: 0.55rem 0.3rem;
+    font-size: 0.75rem;
+  }
+  .certificate-table .certificate-range {
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+  .certificate-range span {
+    display: block;
+  }
+}
 .outcome-metrics,
 .outcome-credits {
   display: grid;

@@ -2,6 +2,15 @@ import { ReportButtons } from "./report-buttons";
 import { projectTabHref } from "../project-tabs";
 import "./outcome.css";
 
+const certificates = [
+  "2602-000004",
+  "2602-000005",
+  "2602-000006",
+  "2602-000007",
+  "2602-000008",
+  "2606-000001",
+];
+
 const credits = [
   ["박지은", "프로젝트 기획 및 전체 총괄"],
   ["송배강", "프로젝트 부총괄 및 전력사용량 측정"],
@@ -42,16 +51,46 @@ export function OutcomePanel() {
               <a href={projectTabHref("history")}>명예의 전당 보기 ↗</a>
             </div>
             <div>
-              <dt>구매한 REC 수량</dt>
-              <dd>5 REC</dd>
+              <dt>할당 재생에너지</dt>
+              <dd>5,449.59 kWh</dd>
             </div>
             <div>
               <dt>탄소 감축 효과</dt>
-              <dd>2,085 kgCO₂eq</dd>
+              <dd>2,274 kgCO₂eq</dd>
             </div>
           </dl>
           <p>발전소명 · 햇빛바람안동 1호</p>
-          <p>인증서 번호 · 확인 예정</p>
+          <details className="outcome-certificates">
+            <summary>소각 인증서 번호 6개</summary>
+            <div className="certificate-table">
+              <table aria-label="소각 인증서 목록">
+                <thead>
+                  <tr>
+                    <th scope="col">인증서 번호 범위</th>
+                    <th scope="col">공급월</th>
+                    <th scope="col">발급일</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {certificates.map((id) => {
+                    const prefix = `PV12-R-057810-${id}-0000`;
+                    const juneIssue = id === "2606-000001";
+
+                    return (
+                      <tr key={id}>
+                        <td className="certificate-range">
+                          <span>{prefix}.000001 ~</span>{" "}
+                          <span>{prefix}.908265</span>
+                        </td>
+                        <td>{juneIssue ? "2026.02" : "2026.01"}</td>
+                        <td>{juneIssue ? "2026.06.01" : "2026.02.27"}</td>
+                      </tr>
+                    );
+                  })}
+                </tbody>
+              </table>
+            </div>
+          </details>
         </section>
         <section>
           <h2>결과보고서 다운로드</h2>
